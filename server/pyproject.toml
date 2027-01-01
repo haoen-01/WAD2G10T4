@@ -31,7 +31,7 @@ dev = [
 # download the model files once with `uv --directory server run python -m silverloop.tts download`.
 # Without it the speech route answers 503 and the browser reads aloud with its own voice.
 tts = [
-  "kokoro-onnx>=0.6.1,<0.7",
+  "kokoro-onnx>=0.6.1,<0.8",
 ]
 
 [build-system]
